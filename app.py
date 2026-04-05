@@ -90,31 +90,6 @@ locations = {
 # PAGE 1 : TRAFFIC HEATMAP
 # --------------------------------------------------
 
-# if page == "Traffic Congestion Heatmap":
-
-#     st.title("Kanpur Traffic Congestion Heatmap")
-
-#     st.write("Red areas indicate higher congestion probability.")
-
-#     centrality = nx.betweenness_centrality(G,k=100)
-
-#     heat_data = []
-
-#     for node,value in centrality.items():
-
-#         lat = G.nodes[node]['y']
-#         lon = G.nodes[node]['x']
-
-#         heat_data.append([lat,lon,value])
-
-#     m = folium.Map(location=[26.4499,80.3319], zoom_start=13)
-
-#     from folium.plugins import HeatMap
-
-#     HeatMap(heat_data).add_to(m)
-
-#     st_folium(m,width=1000,height=600)
-
 @st.cache_data
 def generate_heatmap_data(_G):
 
