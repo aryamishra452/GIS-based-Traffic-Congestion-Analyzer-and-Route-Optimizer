@@ -93,7 +93,7 @@ locations = {
 @st.cache_data
 def generate_heatmap_data(_G):
 
-    centrality = nx.betweenness_centrality(G, k=100)
+    centrality = nx.betweenness_centrality(G, k=20)
 
     heat_data = []
 
